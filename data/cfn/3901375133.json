@@ -1,24 +1,24 @@
 {
   "cfnId": "3901375133",
-  "updatedAt": "2026-11-27T18:39:32.523Z",
+  "updatedAt": "2026-11-28T17:18:49.306Z",
   "main": {
     "id": 28,
     "name": "Mai",
     "toolName": "mai"
   },
   "league": {
-    "points": 28770,
+    "points": 29650,
     "rank": 36,
-    "masterRating": 1501,
+    "masterRating": 1514,
     "masterLeague": 36,
-    "masterRatingRanking": 200587
+    "masterRatingRanking": 164915
   },
-  "playTimeSeconds": 3424584,
+  "playTimeSeconds": 3425573,
   "playTimeByMode": [
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 1196129
+      "seconds": 1196254
     },
     {
       "type": 4,
@@ -28,7 +28,7 @@
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 985864
+      "seconds": 986728
     },
     {
       "type": 3,
@@ -53,8 +53,8 @@
   ],
   "season": {
     "id": 14,
-    "battles": 1060,
-    "wins": 592
+    "battles": 1079,
+    "wins": 604
   },
   "topCharacters": [
     {

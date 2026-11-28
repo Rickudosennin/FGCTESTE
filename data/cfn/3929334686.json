@@ -1,6 +1,6 @@
 {
   "cfnId": "3929334686",
-  "updatedAt": "2026-11-27T18:39:37.414Z",
+  "updatedAt": "2026-11-28T17:18:54.308Z",
   "main": {
     "id": 21,
     "name": "Jamie",
@@ -11,9 +11,9 @@
     "rank": 36,
     "masterRating": 1571,
     "masterLeague": 36,
-    "masterRatingRanking": 87419
+    "masterRatingRanking": 89382
   },
-  "playTimeSeconds": 3292750,
+  "playTimeSeconds": 3292805,
   "playTimeByMode": [
     {
       "type": 4,
@@ -33,7 +33,7 @@
     {
       "type": 5,
       "name": "Battle Hub",
-      "seconds": 121409
+      "seconds": 121464
     },
     {
       "type": 7,
