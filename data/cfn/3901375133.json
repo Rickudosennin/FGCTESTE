@@ -1,34 +1,34 @@
 {
   "cfnId": "3901375133",
-  "updatedAt": "2026-11-28T17:18:49.306Z",
+  "updatedAt": "2026-11-29T17:23:56.203Z",
   "main": {
     "id": 28,
     "name": "Mai",
     "toolName": "mai"
   },
   "league": {
-    "points": 29650,
+    "points": 35564,
     "rank": 36,
-    "masterRating": 1514,
+    "masterRating": 1570,
     "masterLeague": 36,
-    "masterRatingRanking": 164915
+    "masterRatingRanking": 91923
   },
-  "playTimeSeconds": 3425573,
+  "playTimeSeconds": 3453274,
   "playTimeByMode": [
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 1196254
+      "seconds": 1202456
     },
     {
       "type": 4,
       "name": "Custom Room Matches",
-      "seconds": 1080477
+      "seconds": 1091702
     },
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 986728
+      "seconds": 997002
     },
     {
       "type": 3,
@@ -53,15 +53,15 @@
   ],
   "season": {
     "id": 14,
-    "battles": 1079,
-    "wins": 604
+    "battles": 1205,
+    "wins": 660
   },
   "topCharacters": [
     {
       "id": 3,
       "name": "Kimberly",
-      "battles": 246,
-      "wins": 139
+      "battles": 258,
+      "wins": 141
     },
     {
       "id": 12,
@@ -70,10 +70,10 @@
       "wins": 132
     },
     {
-      "id": 21,
-      "name": "Jamie",
-      "battles": 192,
-      "wins": 100
+      "id": 28,
+      "name": "Mai",
+      "battles": 198,
+      "wins": 109
     }
   ]
 }
