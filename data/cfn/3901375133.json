@@ -1,34 +1,34 @@
 {
   "cfnId": "3901375133",
-  "updatedAt": "2026-11-30T21:54:03.347Z",
+  "updatedAt": "2026-12-02T06:28:43.288Z",
   "main": {
-    "id": 34,
-    "name": "Arjun",
-    "toolName": "arjun"
+    "id": 3,
+    "name": "Kimberly",
+    "toolName": "kimberly"
   },
   "league": {
-    "points": 19603,
-    "rank": 31,
-    "masterRating": 0,
-    "masterLeague": 0,
-    "masterRatingRanking": 0
+    "points": 165610,
+    "rank": 36,
+    "masterRating": 1744,
+    "masterLeague": 41,
+    "masterRatingRanking": 12425
   },
-  "playTimeSeconds": 3466997,
+  "playTimeSeconds": 3482653,
   "playTimeByMode": [
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 1204865
+      "seconds": 1207022
     },
     {
       "type": 4,
       "name": "Custom Room Matches",
-      "seconds": 1095692
+      "seconds": 1104051
     },
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 1004326
+      "seconds": 1009466
     },
     {
       "type": 3,
@@ -53,27 +53,27 @@
   ],
   "season": {
     "id": 14,
-    "battles": 1288,
-    "wins": 713
+    "battles": 1382,
+    "wins": 768
   },
   "topCharacters": [
     {
       "id": 3,
       "name": "Kimberly",
-      "battles": 278,
-      "wins": 157
+      "battles": 311,
+      "wins": 181
     },
     {
       "id": 12,
       "name": "Lily",
-      "battles": 231,
-      "wins": 134
+      "battles": 271,
+      "wins": 157
     },
     {
       "id": 21,
       "name": "Jamie",
-      "battles": 204,
-      "wins": 106
+      "battles": 214,
+      "wins": 112
     }
   ]
 }

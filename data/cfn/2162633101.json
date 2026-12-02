@@ -1,6 +1,6 @@
 {
   "cfnId": "2162633101",
-  "updatedAt": "2026-11-30T21:54:18.356Z",
+  "updatedAt": "2026-12-02T06:28:58.444Z",
   "main": {
     "id": 3,
     "name": "Kimberly",
@@ -11,19 +11,19 @@
     "rank": 36,
     "masterRating": 1661,
     "masterLeague": 40,
-    "masterRatingRanking": 31520
+    "masterRatingRanking": 32332
   },
-  "playTimeSeconds": 6097009,
+  "playTimeSeconds": 6118299,
   "playTimeByMode": [
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 2747235
+      "seconds": 2763366
     },
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 2066109
+      "seconds": 2071268
     },
     {
       "type": 4,

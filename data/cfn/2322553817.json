@@ -1,34 +1,34 @@
 {
   "cfnId": "2322553817",
-  "updatedAt": "2026-11-30T21:54:13.105Z",
+  "updatedAt": "2026-12-02T06:28:53.077Z",
   "main": {
     "id": 13,
     "name": "A.K.I.",
     "toolName": "aki"
   },
   "league": {
-    "points": 876676,
+    "points": 877746,
     "rank": 36,
-    "masterRating": 1802,
-    "masterLeague": 42,
-    "masterRatingRanking": 7179
+    "masterRating": 1777,
+    "masterLeague": 41,
+    "masterRatingRanking": 9436
   },
-  "playTimeSeconds": 10082660,
+  "playTimeSeconds": 10102408,
   "playTimeByMode": [
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 7979513
+      "seconds": 7995567
     },
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 1087753
+      "seconds": 1089650
     },
     {
       "type": 4,
       "name": "Custom Room Matches",
-      "seconds": 913186
+      "seconds": 914983
     },
     {
       "type": 5,
@@ -68,15 +68,15 @@
   ],
   "season": {
     "id": 14,
-    "battles": 998,
-    "wins": 585
+    "battles": 1135,
+    "wins": 654
   },
   "topCharacters": [
     {
       "id": 13,
       "name": "A.K.I.",
-      "battles": 998,
-      "wins": 585
+      "battles": 1135,
+      "wins": 654
     }
   ]
 }
