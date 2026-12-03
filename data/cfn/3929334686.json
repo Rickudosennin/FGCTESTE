@@ -1,19 +1,19 @@
 {
   "cfnId": "3929334686",
-  "updatedAt": "2026-12-02T06:28:48.271Z",
+  "updatedAt": "2026-12-03T10:56:13.866Z",
   "main": {
     "id": 21,
     "name": "Jamie",
     "toolName": "jamie"
   },
   "league": {
-    "points": 141324,
+    "points": 141724,
     "rank": 36,
-    "masterRating": 1601,
-    "masterLeague": 40,
-    "masterRatingRanking": 73386
+    "masterRating": 1458,
+    "masterLeague": 36,
+    "masterRatingRanking": 358440
   },
-  "playTimeSeconds": 3304016,
+  "playTimeSeconds": 3306615,
   "playTimeByMode": [
     {
       "type": 4,
@@ -33,7 +33,7 @@
     {
       "type": 5,
       "name": "Battle Hub",
-      "seconds": 124530
+      "seconds": 127129
     },
     {
       "type": 7,
@@ -68,15 +68,15 @@
   ],
   "season": {
     "id": 14,
-    "battles": 353,
-    "wins": 197
+    "battles": 412,
+    "wins": 218
   },
   "topCharacters": [
     {
       "id": 21,
       "name": "Jamie",
-      "battles": 353,
-      "wins": 197
+      "battles": 412,
+      "wins": 218
     }
   ]
 }

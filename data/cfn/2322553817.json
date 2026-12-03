@@ -1,6 +1,6 @@
 {
   "cfnId": "2322553817",
-  "updatedAt": "2026-12-02T06:28:53.077Z",
+  "updatedAt": "2026-12-03T10:56:19.194Z",
   "main": {
     "id": 13,
     "name": "A.K.I.",
@@ -11,7 +11,7 @@
     "rank": 36,
     "masterRating": 1777,
     "masterLeague": 41,
-    "masterRatingRanking": 9436
+    "masterRatingRanking": 9829
   },
   "playTimeSeconds": 10102408,
   "playTimeByMode": [
