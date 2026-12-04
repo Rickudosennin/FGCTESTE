@@ -1,34 +1,34 @@
 {
   "cfnId": "3901375133",
-  "updatedAt": "2026-12-03T10:56:07.888Z",
+  "updatedAt": "2026-12-04T17:40:12.358Z",
   "main": {
-    "id": 22,
-    "name": "Akuma",
-    "toolName": "gouki"
+    "id": 3,
+    "name": "Kimberly",
+    "toolName": "kimberly"
   },
   "league": {
-    "points": 24502,
-    "rank": 35,
-    "masterRating": 0,
-    "masterLeague": 0,
-    "masterRatingRanking": 0
+    "points": 176257,
+    "rank": 36,
+    "masterRating": 1727,
+    "masterLeague": 41,
+    "masterRatingRanking": 15686
   },
-  "playTimeSeconds": 3496548,
+  "playTimeSeconds": 3529304,
   "playTimeByMode": [
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 1210980
+      "seconds": 1222715
     },
     {
       "type": 4,
       "name": "Custom Room Matches",
-      "seconds": 1104260
+      "seconds": 1112124
     },
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 1019194
+      "seconds": 1032351
     },
     {
       "type": 3,
@@ -53,21 +53,21 @@
   ],
   "season": {
     "id": 14,
-    "battles": 1462,
-    "wins": 805
+    "battles": 1567,
+    "wins": 861
   },
   "topCharacters": [
     {
       "id": 3,
       "name": "Kimberly",
-      "battles": 373,
-      "wins": 211
+      "battles": 467,
+      "wins": 264
     },
     {
       "id": 12,
       "name": "Lily",
-      "battles": 271,
-      "wins": 157
+      "battles": 282,
+      "wins": 160
     },
     {
       "id": 21,
