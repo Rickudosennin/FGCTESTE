@@ -1,6 +1,6 @@
 {
   "cfnId": "3929334686",
-  "updatedAt": "2026-12-04T17:40:17.376Z",
+  "updatedAt": "2026-12-05T17:42:08.872Z",
   "main": {
     "id": 21,
     "name": "Jamie",
@@ -11,7 +11,7 @@
     "rank": 36,
     "masterRating": 1478,
     "masterLeague": 36,
-    "masterRatingRanking": 318749
+    "masterRatingRanking": 323614
   },
   "playTimeSeconds": 3314114,
   "playTimeByMode": [

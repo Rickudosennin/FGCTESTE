@@ -1,29 +1,29 @@
 {
   "cfnId": "2162633101",
-  "updatedAt": "2026-12-04T17:40:27.545Z",
+  "updatedAt": "2026-12-05T17:42:18.951Z",
   "main": {
     "id": 3,
     "name": "Kimberly",
     "toolName": "kimberly"
   },
   "league": {
-    "points": 186165,
+    "points": 186257,
     "rank": 36,
-    "masterRating": 1661,
+    "masterRating": 1659,
     "masterLeague": 40,
-    "masterRatingRanking": 34087
+    "masterRatingRanking": 35655
   },
-  "playTimeSeconds": 6118299,
+  "playTimeSeconds": 6122567,
   "playTimeByMode": [
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 2763366
+      "seconds": 2764902
     },
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 2071268
+      "seconds": 2074000
     },
     {
       "type": 4,
@@ -63,21 +63,21 @@
   ],
   "season": {
     "id": 14,
-    "battles": 1049,
-    "wins": 555
+    "battles": 1069,
+    "wins": 563
   },
   "topCharacters": [
     {
       "id": 3,
       "name": "Kimberly",
-      "battles": 839,
-      "wins": 444
+      "battles": 849,
+      "wins": 449
     },
     {
       "id": 34,
       "name": "Arjun",
-      "battles": 77,
-      "wins": 41
+      "battles": 87,
+      "wins": 44
     },
     {
       "id": 32,
