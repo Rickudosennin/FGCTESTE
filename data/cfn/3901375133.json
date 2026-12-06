@@ -1,34 +1,34 @@
 {
   "cfnId": "3901375133",
-  "updatedAt": "2026-12-05T17:42:02.916Z",
+  "updatedAt": "2026-12-06T17:36:56.793Z",
   "main": {
-    "id": 19,
-    "name": "Ed",
-    "toolName": "ed"
+    "id": 21,
+    "name": "Jamie",
+    "toolName": "jamie"
   },
   "league": {
-    "points": 85223,
+    "points": 60865,
     "rank": 36,
-    "masterRating": 1598,
+    "masterRating": 1584,
     "masterLeague": 36,
-    "masterRatingRanking": 84502
+    "masterRatingRanking": 92530
   },
-  "playTimeSeconds": 3546572,
+  "playTimeSeconds": 3561302,
   "playTimeByMode": [
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 1226481
+      "seconds": 1234656
     },
     {
       "type": 4,
       "name": "Custom Room Matches",
-      "seconds": 1117772
+      "seconds": 1120424
     },
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 1039667
+      "seconds": 1043519
     },
     {
       "type": 3,
@@ -38,7 +38,7 @@
     {
       "type": 5,
       "name": "Battle Hub",
-      "seconds": 6967
+      "seconds": 7018
     },
     {
       "type": 7,
@@ -53,15 +53,15 @@
   ],
   "season": {
     "id": 14,
-    "battles": 1673,
-    "wins": 905
+    "battles": 1714,
+    "wins": 928
   },
   "topCharacters": [
     {
       "id": 3,
       "name": "Kimberly",
-      "battles": 521,
-      "wins": 288
+      "battles": 545,
+      "wins": 301
     },
     {
       "id": 12,
@@ -72,8 +72,8 @@
     {
       "id": 21,
       "name": "Jamie",
-      "battles": 214,
-      "wins": 112
+      "battles": 224,
+      "wins": 119
     }
   ]
 }
