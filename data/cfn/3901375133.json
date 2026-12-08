@@ -1,6 +1,6 @@
 {
   "cfnId": "3901375133",
-  "updatedAt": "2026-12-07T22:25:09.770Z",
+  "updatedAt": "2026-12-08T21:05:45.170Z",
   "main": {
     "id": 12,
     "name": "Lily",
@@ -11,24 +11,24 @@
     "rank": 36,
     "masterRating": 1822,
     "masterLeague": 42,
-    "masterRatingRanking": 5875
+    "masterRatingRanking": 6039
   },
-  "playTimeSeconds": 3600257,
+  "playTimeSeconds": 3629106,
   "playTimeByMode": [
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 1246151
+      "seconds": 1252908
     },
     {
       "type": 4,
       "name": "Custom Room Matches",
-      "seconds": 1125337
+      "seconds": 1142997
     },
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 1063327
+      "seconds": 1067759
     },
     {
       "type": 3,
@@ -53,26 +53,26 @@
   ],
   "season": {
     "id": 14,
-    "battles": 1892,
-    "wins": 1033
+    "battles": 1992,
+    "wins": 1098
   },
   "topCharacters": [
     {
       "id": 3,
       "name": "Kimberly",
-      "battles": 598,
-      "wins": 335
+      "battles": 607,
+      "wins": 342
     },
     {
       "id": 12,
       "name": "Lily",
-      "battles": 354,
-      "wins": 200
+      "battles": 401,
+      "wins": 226
     },
     {
       "id": 21,
       "name": "Jamie",
-      "battles": 242,
+      "battles": 244,
       "wins": 123
     }
   ]
