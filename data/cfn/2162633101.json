@@ -1,6 +1,6 @@
 {
   "cfnId": "2162633101",
-  "updatedAt": "2026-12-08T21:06:00.913Z",
+  "updatedAt": "2026-12-09T23:51:58.785Z",
   "main": {
     "id": 3,
     "name": "Kimberly",
@@ -11,9 +11,9 @@
     "rank": 36,
     "masterRating": 1601,
     "masterLeague": 40,
-    "masterRatingRanking": 81828
+    "masterRatingRanking": 82870
   },
-  "playTimeSeconds": 6162669,
+  "playTimeSeconds": 6164782,
   "playTimeByMode": [
     {
       "type": 2,
@@ -23,12 +23,12 @@
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 2087510
+      "seconds": 2088242
     },
     {
       "type": 4,
       "name": "Custom Room Matches",
-      "seconds": 706618
+      "seconds": 707999
     },
     {
       "type": 5,
@@ -63,15 +63,15 @@
   ],
   "season": {
     "id": 14,
-    "battles": 1224,
-    "wins": 626
+    "battles": 1252,
+    "wins": 636
   },
   "topCharacters": [
     {
       "id": 3,
       "name": "Kimberly",
-      "battles": 1004,
-      "wins": 512
+      "battles": 1032,
+      "wins": 522
     },
     {
       "id": 34,

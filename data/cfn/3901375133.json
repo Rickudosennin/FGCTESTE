@@ -1,6 +1,6 @@
 {
   "cfnId": "3901375133",
-  "updatedAt": "2026-12-08T21:05:45.170Z",
+  "updatedAt": "2026-12-09T23:51:43.807Z",
   "main": {
     "id": 12,
     "name": "Lily",
@@ -11,7 +11,7 @@
     "rank": 36,
     "masterRating": 1822,
     "masterLeague": 42,
-    "masterRatingRanking": 6039
+    "masterRatingRanking": 6175
   },
   "playTimeSeconds": 3629106,
   "playTimeByMode": [

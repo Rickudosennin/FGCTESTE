@@ -1,19 +1,19 @@
 {
   "cfnId": "3929334686",
-  "updatedAt": "2026-12-08T21:05:50.761Z",
+  "updatedAt": "2026-12-09T23:51:48.680Z",
   "main": {
     "id": 21,
     "name": "Jamie",
     "toolName": "jamie"
   },
   "league": {
-    "points": 148398,
+    "points": 148598,
     "rank": 36,
-    "masterRating": 1570,
+    "masterRating": 1555,
     "masterLeague": 36,
-    "masterRatingRanking": 105339
+    "masterRatingRanking": 121532
   },
-  "playTimeSeconds": 3343530,
+  "playTimeSeconds": 3343733,
   "playTimeByMode": [
     {
       "type": 4,
@@ -23,7 +23,7 @@
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 833709
+      "seconds": 833912
     },
     {
       "type": 8,
@@ -68,15 +68,15 @@
   ],
   "season": {
     "id": 14,
-    "battles": 613,
-    "wins": 323
+    "battles": 622,
+    "wins": 327
   },
   "topCharacters": [
     {
       "id": 21,
       "name": "Jamie",
-      "battles": 613,
-      "wins": 323
+      "battles": 622,
+      "wins": 327
     }
   ]
 }
