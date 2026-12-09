@@ -10,11 +10,11 @@
   "currency": "BRL",
   "sourceUrl": "https://gg.deals/game/blazblue-centralfiction/",
   "prices": {
-    "currentRetail": "60.66",
-    "currentKeyshops": "14.99",
+    "currentRetail": "21.89",
+    "currentKeyshops": "14.36",
     "historicalRetail": "8.86",
     "historicalKeyshops": "8.39",
-    "shopRetail": null
+    "shopRetail": "steam"
   },
-  "updatedAt": "2026-12-09T03:43:40.504Z"
+  "updatedAt": "2026-12-09T20:45:10.373Z"
 }
