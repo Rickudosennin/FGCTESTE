@@ -10,11 +10,11 @@
   "currency": "BRL",
   "sourceUrl": "https://gg.deals/game/tekken-8/",
   "prices": {
-    "currentRetail": "161.94",
-    "currentKeyshops": "102.24",
+    "currentRetail": "106.14",
+    "currentKeyshops": "102.18",
     "historicalRetail": "94.99",
     "historicalKeyshops": "90.17",
-    "shopRetail": null
+    "shopRetail": "steam"
   },
-  "updatedAt": "2026-12-10T14:23:08.043Z"
+  "updatedAt": "2026-12-11T09:10:56.920Z"
 }
