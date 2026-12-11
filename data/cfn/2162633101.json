@@ -1,34 +1,34 @@
 {
   "cfnId": "2162633101",
-  "updatedAt": "2026-12-09T23:51:58.785Z",
+  "updatedAt": "2026-12-11T02:16:51.872Z",
   "main": {
     "id": 3,
     "name": "Kimberly",
     "toolName": "kimberly"
   },
   "league": {
-    "points": 190077,
+    "points": 191573,
     "rank": 36,
-    "masterRating": 1601,
+    "masterRating": 1602,
     "masterLeague": 40,
-    "masterRatingRanking": 82870
+    "masterRatingRanking": 81027
   },
-  "playTimeSeconds": 6164782,
+  "playTimeSeconds": 6181221,
   "playTimeByMode": [
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 2774172
+      "seconds": 2780833
     },
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 2088242
+      "seconds": 2089842
     },
     {
       "type": 4,
       "name": "Custom Room Matches",
-      "seconds": 707999
+      "seconds": 716177
     },
     {
       "type": 5,
@@ -63,15 +63,15 @@
   ],
   "season": {
     "id": 14,
-    "battles": 1252,
-    "wins": 636
+    "battles": 1315,
+    "wins": 665
   },
   "topCharacters": [
     {
       "id": 3,
       "name": "Kimberly",
-      "battles": 1032,
-      "wins": 522
+      "battles": 1078,
+      "wins": 545
     },
     {
       "id": 34,
@@ -82,8 +82,8 @@
     {
       "id": 32,
       "name": "Ingrid",
-      "battles": 43,
-      "wins": 16
+      "battles": 60,
+      "wins": 22
     }
   ]
 }
