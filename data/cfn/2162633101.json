@@ -1,6 +1,6 @@
 {
   "cfnId": "2162633101",
-  "updatedAt": "2026-12-11T02:16:51.872Z",
+  "updatedAt": "2026-12-12T02:05:12.570Z",
   "main": {
     "id": 3,
     "name": "Kimberly",
@@ -11,7 +11,7 @@
     "rank": 36,
     "masterRating": 1602,
     "masterLeague": 40,
-    "masterRatingRanking": 81027
+    "masterRatingRanking": 82141
   },
   "playTimeSeconds": 6181221,
   "playTimeByMode": [

@@ -1,24 +1,24 @@
 {
   "cfnId": "3901375133",
-  "updatedAt": "2026-12-11T02:16:35.643Z",
+  "updatedAt": "2026-12-12T02:04:57.745Z",
   "main": {
-    "id": 30,
-    "name": "C. Viper",
-    "toolName": "cviper"
+    "id": 19,
+    "name": "Ed",
+    "toolName": "ed"
   },
   "league": {
-    "points": 90617,
+    "points": 86070,
     "rank": 36,
-    "masterRating": 1676,
-    "masterLeague": 40,
-    "masterRatingRanking": 34437
+    "masterRating": 1571,
+    "masterLeague": 36,
+    "masterRatingRanking": 108424
   },
-  "playTimeSeconds": 3646301,
+  "playTimeSeconds": 3647721,
   "playTimeByMode": [
     {
       "type": 8,
       "name": "Practice",
-      "seconds": 1260817
+      "seconds": 1261958
     },
     {
       "type": 4,
@@ -28,7 +28,7 @@
     {
       "type": 2,
       "name": "Ranked Matches",
-      "seconds": 1072145
+      "seconds": 1072424
     },
     {
       "type": 3,
@@ -53,15 +53,15 @@
   ],
   "season": {
     "id": 14,
-    "battles": 2034,
-    "wins": 1124
+    "battles": 2060,
+    "wins": 1135
   },
   "topCharacters": [
     {
       "id": 3,
       "name": "Kimberly",
-      "battles": 609,
-      "wins": 342
+      "battles": 613,
+      "wins": 344
     },
     {
       "id": 12,
@@ -72,7 +72,7 @@
     {
       "id": 21,
       "name": "Jamie",
-      "battles": 244,
+      "battles": 246,
       "wins": 123
     }
   ]
